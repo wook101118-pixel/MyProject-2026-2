@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 778ce6c1617c2204b8928ae760549403, type: 3}
+  m_Name: Stage Selection Data
+  m_EditorClassIdentifier: 
+  stages:
+  - stageId: stage-1
+    prerequisiteStageId: 
+    sceneName: FirstStage
+    displayName: 스테이지 1
+    thumbnail: {fileID: 0}
+  - stageId: stage-2
+    prerequisiteStageId: stage-1
+    sceneName: SecondStage
+    displayName: 스테이지 2
+    thumbnail: {fileID: 0}
+  - stageId: stage-3
+    prerequisiteStageId: stage-2
+    sceneName: ThirdStage
+    displayName: 스테이지 3
+    thumbnail: {fileID: 0}

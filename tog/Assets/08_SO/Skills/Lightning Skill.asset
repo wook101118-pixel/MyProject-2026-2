@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a7c306500adfd9408a6a2dc76fed8a9, type: 3}
+  m_Name: Lightning Skill
+  m_EditorClassIdentifier: 
+  skillId: lightning
+  displayName: "\uBC88\uAC1C"
+  description: LIGHTNING
+  icon: {fileID: -7009861490221200291, guid: d3ccc7eed57a55143a7f336c5d9296fb, type: 3}
+  cooldown: 60
+  targetMode: 2
+  range: 100
+  effectRadius: 1.8
+  requireTargetCollider: 0
+  validTargetLayers:
+    serializedVersion: 2
+    m_Bits: 128
+  useSoundId: 32
+  effectPrefab: {fileID: 2727857776786563329, guid: 11121c9c4514a2e4f9737cae931da73d, type: 3}
+  damage: 30
+  duration: 0.2

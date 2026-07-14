@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Tile
+  - Enemy
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player
+  - Enemy
+  - World
+  - destructibleMask
+  - Occluder
+  - Neutral
+  - Props
+  - TowerPlacementTile
+  - TowerSelectionHitbox
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: GrassRoad
+    uniqueID: 2744980935
+    locked: 0
+  - name: Grass
+    uniqueID: 3626935481
+    locked: 0
+  m_RenderingLayers:
+  - Default

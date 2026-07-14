@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0f18a9fed8521e4987ff2fd7330a7c4, type: 3}
+  m_Name: Wizard Tower Data
+  m_EditorClassIdentifier: 
+  towerName: "\uB9C8\uBC95\uC0AC\uD0C0\uC6CC"
+  towerPrefab: {fileID: 3431084195983052273, guid: 18d5b706e61e58146a553e317355b6d2, type: 3}
+  projectilePrefab: {fileID: 5676692702009557659, guid: 18552ba8db304a044bd836bc41ad9eb9, type: 3}
+  attackAnimatorController: {fileID: 9100000, guid: ca5ee7940bc439b43abf4ce98eb370e7, type: 2}
+  attackSoundId: 18
+  buildGold: 200
+  attackRange: 3.5
+  attackRate: 1.8
+  attackDamage: 15
+  maxLevel: 3
+  levels:
+  - attackDamage: 20
+    attackRate: 3.5
+    firstAttackTime: 2
+    attackTimingVersion: 1
+    attackRange: 3.5
+    upgradeGold: 0
+    worldSprite: {fileID: 21300000, guid: 9150ff9a3f88646ddaf1ed327afa1315, type: 3}
+    panelSprite: {fileID: 21300000, guid: 9150ff9a3f88646ddaf1ed327afa1315, type: 3}
+    panelOverlaySprite: {fileID: 0}
+    panelOverlayAnchor: {x: 0.5, y: 0.5}
+    panelOverlaySizeRatio: {x: 0.3, y: 0.3}
+    panelOverlayRotation: 0
+    panelOverlayFlipX: 0
+    panelOverlayFlipY: 0
+  - attackDamage: 40
+    attackRate: 3
+    firstAttackTime: 1.5
+    attackTimingVersion: 1
+    attackRange: 4
+    upgradeGold: 370
+    worldSprite: {fileID: 21300000, guid: c84d25441265a4e42b000f20f8fb20d8, type: 3}
+    panelSprite: {fileID: 21300000, guid: c84d25441265a4e42b000f20f8fb20d8, type: 3}
+    panelOverlaySprite: {fileID: 0}
+    panelOverlayAnchor: {x: 0.5, y: 0.5}
+    panelOverlaySizeRatio: {x: 0.3, y: 0.3}
+    panelOverlayRotation: 0
+    panelOverlayFlipX: 0
+    panelOverlayFlipY: 0
+  - attackDamage: 60
+    attackRate: 2.5
+    firstAttackTime: 1
+    attackTimingVersion: 1
+    attackRange: 4.5
+    upgradeGold: 560
+    worldSprite: {fileID: 21300000, guid: 3cbd575d4968745d3a7f79a654fae04a, type: 3}
+    panelSprite: {fileID: 21300000, guid: 3cbd575d4968745d3a7f79a654fae04a, type: 3}
+    panelOverlaySprite: {fileID: 0}
+    panelOverlayAnchor: {x: 0.5, y: 0.5}
+    panelOverlaySizeRatio: {x: 0.3, y: 0.3}
+    panelOverlayRotation: 0
+    panelOverlayFlipX: 0
+    panelOverlayFlipY: 0
+  explosionEffectPrefab: {fileID: 6621057564302272432, guid: bf5d60e965af1614084aa3c3eb97bd1c, type: 3}
+  wizardLevels:
+  - explosionRadius: 0.7
+    maxTargets: 3
+    slowDuration: 1
+    slowMultiplier: 0
+  - explosionRadius: 0.9
+    maxTargets: 5
+    slowDuration: 1
+    slowMultiplier: 0
+  - explosionRadius: 1.15
+    maxTargets: 7
+    slowDuration: 1
+    slowMultiplier: 0.8
+  groundAndAirLevels:
+  - attackDamage: 9
+    attackRate: 1.26
+    firstAttackTime: 0.63
+    attackRange: 3.5
+  - attackDamage: 18
+    attackRate: 1.19
+    firstAttackTime: 0.595
+    attackRange: 4
+  - attackDamage: 33
+    attackRate: 1.12
+    firstAttackTime: 0.56
+    attackRange: 4.5

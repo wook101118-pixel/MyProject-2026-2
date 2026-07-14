@@ -1,0 +1,533 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3f823d9843b4fd8a8209ed5576d6760, type: 3}
+  m_Name: Default Sound Catalog
+  m_EditorClassIdentifier: 
+  entries:
+  - soundId: 0
+    group: 0
+    audioClip: {fileID: 8300000, guid: 64e66876e53f24748bdb30b406ea4ae4, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.67
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 1
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0
+    maximumSimultaneousCount: 1
+  - soundId: 1
+    group: 0
+    audioClip: {fileID: 8300000, guid: dd7c92852ebfdc546aa0f5e89abf4813, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.85
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0
+    maximumSimultaneousCount: 1
+  - soundId: 2
+    group: 0
+    audioClip: {fileID: 8300000, guid: 8a61f7286f4411b49afdfb21729b5a3c, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.85
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0
+    maximumSimultaneousCount: 1
+  - soundId: 3
+    group: 1
+    audioClip: {fileID: 8300000, guid: 78a1cede9d8e92e40ad06ae6e134e292, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.45
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.08
+    maximumSimultaneousCount: 1
+  - soundId: 4
+    group: 1
+    audioClip: {fileID: 8300000, guid: beddccf943706cf42aa223d41d726f28, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.52
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.04
+    maximumSimultaneousCount: 2
+  - soundId: 5
+    group: 1
+    audioClip: {fileID: 8300000, guid: beddccf943706cf42aa223d41d726f28, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.52
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.08
+    maximumSimultaneousCount: 1
+  - soundId: 6
+    group: 1
+    audioClip: {fileID: 8300000, guid: 32d0517fc5900e54f83d7c346a6caad2, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.52
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.12
+    maximumSimultaneousCount: 1
+  - soundId: 7
+    group: 1
+    audioClip: {fileID: 8300000, guid: beddccf943706cf42aa223d41d726f28, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.58
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.12
+    maximumSimultaneousCount: 1
+  - soundId: 8
+    group: 1
+    audioClip: {fileID: 8300000, guid: beddccf943706cf42aa223d41d726f28, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.58
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.12
+    maximumSimultaneousCount: 1
+  - soundId: 9
+    group: 3
+    audioClip: {fileID: 8300000, guid: e92975bb7849ec749bfa5eac6d8caef5, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.66
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.25
+    maximumSimultaneousCount: 1
+  - soundId: 10
+    group: 3
+    audioClip: {fileID: 8300000, guid: 7d69c949890a8e247a9685761da0536c, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.25
+    maximumSimultaneousCount: 1
+  - soundId: 11
+    group: 3
+    audioClip: {fileID: 8300000, guid: e92975bb7849ec749bfa5eac6d8caef5, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.68
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.3
+    maximumSimultaneousCount: 1
+  - soundId: 12
+    group: 3
+    audioClip: {fileID: 8300000, guid: 62cc8c35cfa60dc4582594c3da6cbaee, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.58
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.35
+    maximumSimultaneousCount: 1
+  - soundId: 13
+    group: 1
+    audioClip: {fileID: 8300000, guid: beddccf943706cf42aa223d41d726f28, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.52
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.08
+    maximumSimultaneousCount: 1
+  - soundId: 14
+    group: 2
+    audioClip: {fileID: 8300000, guid: 8172ec0a93382b64cbc24b22f53ad41c, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.52
+    pitch: 1
+    minimumPitch: 0.97
+    maximumPitch: 1.03
+    loop: 0
+    spatialBlend: 0.65
+    minimumDistance: 4
+    maximumDistance: 42
+    minimumPlayInterval: 0.1
+    maximumSimultaneousCount: 2
+  - soundId: 15
+    group: 1
+    audioClip: {fileID: 8300000, guid: 99c6374bc1760c3438affb1474562fdc, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.52
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.1
+    maximumSimultaneousCount: 1
+  - soundId: 16
+    group: 1
+    audioClip: {fileID: 8300000, guid: c9a65cb4fcbf1c544a53ea18365b886c, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.52
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.1
+    maximumSimultaneousCount: 1
+  - soundId: 17
+    group: 2
+    audioClip: {fileID: 8300000, guid: cff8cee257ecbdb4f940e0dbd7983dd6, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.48
+    pitch: 1
+    minimumPitch: 0.97
+    maximumPitch: 1.03
+    loop: 0
+    spatialBlend: 0.7
+    minimumDistance: 4
+    maximumDistance: 42
+    minimumPlayInterval: 0.07
+    maximumSimultaneousCount: 3
+  - soundId: 18
+    group: 2
+    audioClip: {fileID: 8300000, guid: 1ff407128d69f1f418969a9b2038d7e0, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.48
+    pitch: 1
+    minimumPitch: 0.97
+    maximumPitch: 1.03
+    loop: 0
+    spatialBlend: 0.7
+    minimumDistance: 4
+    maximumDistance: 42
+    minimumPlayInterval: 0.09
+    maximumSimultaneousCount: 3
+  - soundId: 19
+    group: 2
+    audioClip: {fileID: 8300000, guid: 9f9e9c2323a1a964ababa53838ab148c, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.58
+    pitch: 1
+    minimumPitch: 0.97
+    maximumPitch: 1.03
+    loop: 0
+    spatialBlend: 0.78
+    minimumDistance: 4
+    maximumDistance: 42
+    minimumPlayInterval: 0.16
+    maximumSimultaneousCount: 2
+  - soundId: 20
+    group: 2
+    audioClip: {fileID: 8300000, guid: 970e0d3fda899f0449103cdaf604c713, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.38
+    pitch: 1
+    minimumPitch: 0.97
+    maximumPitch: 1.03
+    loop: 0
+    spatialBlend: 0.58
+    minimumDistance: 4
+    maximumDistance: 42
+    minimumPlayInterval: 0.12
+    maximumSimultaneousCount: 3
+  - soundId: 21
+    group: 2
+    audioClip: {fileID: 8300000, guid: 87bd39d0cf8668e46b59db2af6c63dbe, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.38
+    pitch: 1
+    minimumPitch: 0.97
+    maximumPitch: 1.03
+    loop: 0
+    spatialBlend: 0.7
+    minimumDistance: 4
+    maximumDistance: 42
+    minimumPlayInterval: 0.07
+    maximumSimultaneousCount: 4
+  - soundId: 22
+    group: 2
+    audioClip: {fileID: 8300000, guid: ab406fffbeaeae1449ad0b1f657bcd63, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.48
+    pitch: 1
+    minimumPitch: 0.97
+    maximumPitch: 1.03
+    loop: 0
+    spatialBlend: 0.7
+    minimumDistance: 4
+    maximumDistance: 42
+    minimumPlayInterval: 0.11
+    maximumSimultaneousCount: 3
+  - soundId: 23
+    group: 3
+    audioClip: {fileID: 8300000, guid: 3de8aa8f308db0e4996a762f453541d8, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.58
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.3
+    maximumSimultaneousCount: 1
+  - soundId: 24
+    group: 1
+    audioClip: {fileID: 8300000, guid: 0890cad7af8bf2643ad3e1ced67c310b, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.48
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.08
+    maximumSimultaneousCount: 2
+  - soundId: 25
+    group: 1
+    audioClip: {fileID: 8300000, guid: 0b785dfa5a09faf40a7707f4a7d53533, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.48
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.08
+    maximumSimultaneousCount: 2
+  - soundId: 26
+    group: 4
+    audioClip: {fileID: 8300000, guid: 6246e81103392fb499148439c6e360ea, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.42
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0
+    maximumSimultaneousCount: 1
+  - soundId: 27
+    group: 4
+    audioClip: {fileID: 8300000, guid: 1e1f414308e39f14db92e810d9f73e6b, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.52
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0
+    maximumSimultaneousCount: 1
+  - soundId: 28
+    group: 1
+    audioClip: {fileID: 8300000, guid: 4bbcb5e1c055b7b49b638217bd9eb11a, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.45
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.08
+    maximumSimultaneousCount: 1
+  - soundId: 29
+    group: 1
+    audioClip: {fileID: 8300000, guid: 58da46adab0c1d94e9350adf5cbb739c, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.52
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.12
+    maximumSimultaneousCount: 1
+  - soundId: 30
+    group: 1
+    audioClip: {fileID: 8300000, guid: beddccf943706cf42aa223d41d726f28, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.52
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.08
+    maximumSimultaneousCount: 1
+  - soundId: 31
+    group: 1
+    audioClip: {fileID: 8300000, guid: beddccf943706cf42aa223d41d726f28, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.52
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.08
+    maximumSimultaneousCount: 1
+  - soundId: 32
+    group: 2
+    audioClip: {fileID: 8300000, guid: beddccf943706cf42aa223d41d726f28, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.52
+    pitch: 1
+    minimumPitch: 0.97
+    maximumPitch: 1.03
+    loop: 0
+    spatialBlend: 0.78
+    minimumDistance: 4
+    maximumDistance: 42
+    minimumPlayInterval: 0.13
+    maximumSimultaneousCount: 3
+  - soundId: 33
+    group: 1
+    audioClip: {fileID: 8300000, guid: 4bbcb5e1c055b7b49b638217bd9eb11a, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.52
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.14
+    maximumSimultaneousCount: 1
+  - soundId: 34
+    group: 3
+    audioClip: {fileID: 8300000, guid: b40a4c57b7fcc7e44b6d9efd27561a39, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.66
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.4
+    maximumSimultaneousCount: 1
+  - soundId: 35
+    group: 3
+    audioClip: {fileID: 8300000, guid: 60b23b2c6e526c041b22a448e80bbb0e, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.66
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 0
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0.3
+    maximumSimultaneousCount: 1
+  - soundId: 36
+    group: 0
+    audioClip: {fileID: 8300000, guid: 083a83117603af14e91ecde2cca99077, type: 3}
+    mixerGroup: {fileID: 0}
+    volume: 0.7
+    pitch: 1
+    minimumPitch: 1
+    maximumPitch: 1
+    loop: 1
+    spatialBlend: 0
+    minimumDistance: 1
+    maximumDistance: 20
+    minimumPlayInterval: 0
+    maximumSimultaneousCount: 1

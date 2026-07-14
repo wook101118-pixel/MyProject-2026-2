@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3540652413681841902
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3860894705584712306}
+  - component: {fileID: 5147734017849599766}
+  - component: {fileID: 5260118113560945253}
+  m_Layer: 0
+  m_Name: Soldier Squad Skill Effect
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3860894705584712306
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3540652413681841902}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5147734017849599766
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3540652413681841902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f44b4860f3816cc498e7eb142c51cacb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  inactiveRoot: {fileID: 0}
+--- !u!114 &5260118113560945253
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3540652413681841902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b289763c4d169f4bafc0b725e5f4e42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  soldierPrefab: {fileID: 5047917683509704522, guid: 416f38df2f2562c49988bceb6c4ce017, type: 3}
+  visualProfiles:
+  - animatorController: {fileID: 9100000, guid: 5135234c7bb9698449e66d337cc35f8d, type: 2}
+    idleSprite: {fileID: 222377792815555279, guid: d094d5f9d47a44b70a71f4355e2c18b5, type: 3}
+  - animatorController: {fileID: 9100000, guid: f65129abeb73cb54e929eb90b51aa5ed, type: 2}
+    idleSprite: {fileID: -1267550136445687439, guid: cf3be3dafe57b419e885340c0873aad0, type: 3}
+  firstSoldierOffset: {x: -0.4, y: 0}
+  secondSoldierOffset: {x: 0.4, y: 0}
+  lifetime: 30
+  soldierData:
+    maxHealth: 16
+    armor: 0.05
+    minDamage: 1
+    maxDamage: 2
+    attackInterval: 1.25
+    moveSpeed: 2.4
+    detectionRange: 1.75
+    activityRange: 2.75
+    attackRange: 0.35
+    respawnDelay: 999
+    idleRegenerationPerSecond: 5
+    combatRegenerationPercentPerSecond: 0.01
+    regenerationDelayAfterDamage: 10
+    targetScanInterval: 0.15
+    blockadeRadius: 0.65
+    waitingSpacing: 0.45
+    blockadeCheckInterval: 0.1
+    attackImpactNormalizedTime: 0.55
+    deathFadeDuration: 0.3

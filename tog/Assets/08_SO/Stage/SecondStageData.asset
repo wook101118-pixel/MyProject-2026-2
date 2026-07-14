@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87a54bd288a44f019aca2ec9985bdbaa, type: 3}
+  m_Name: SecondStageData
+  m_EditorClassIdentifier:
+  waves:
+  - enemies:
+    - {fileID: 11400000, guid: 4a62579141c34d079490e8b2b97d3004, type: 2}
+    maxEnemyCount: 8
+    spawnTime: 1.1
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: 4a62579141c34d079490e8b2b97d3004, type: 2}
+    - {fileID: 11400000, guid: f19ac8717a5d41fe8f4f1379f88d3002, type: 2}
+    maxEnemyCount: 12
+    spawnTime: 1
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: 0c95118b239c47e79734a43da96d3003, type: 2}
+    maxEnemyCount: 12
+    spawnTime: 1
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: f19ac8717a5d41fe8f4f1379f88d3002, type: 2}
+    - {fileID: 11400000, guid: 0c95118b239c47e79734a43da96d3003, type: 2}
+    maxEnemyCount: 14
+    spawnTime: 0.9
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: 0c95118b239c47e79734a43da96d3003, type: 2}
+    - {fileID: 11400000, guid: eb35cf2a8dc447cbab9671fd335d3006, type: 2}
+    maxEnemyCount: 16
+    spawnTime: 0.9
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: 76b7bf89383522f4783ccb67ad7d412a, type: 2}
+    - {fileID: 11400000, guid: 4a62579141c34d079490e8b2b97d3004, type: 2}
+    maxEnemyCount: 16
+    spawnTime: 0.9
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: 1b9b423421539754db39b23ac14ae1cb, type: 2}
+    - {fileID: 11400000, guid: f19ac8717a5d41fe8f4f1379f88d3002, type: 2}
+    maxEnemyCount: 16
+    spawnTime: 0.85
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: 0c95118b239c47e79734a43da96d3003, type: 2}
+    - {fileID: 11400000, guid: 76b7bf89383522f4783ccb67ad7d412a, type: 2}
+    - {fileID: 11400000, guid: eb35cf2a8dc447cbab9671fd335d3006, type: 2}
+    maxEnemyCount: 20
+    spawnTime: 0.8
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: 1b9b423421539754db39b23ac14ae1cb, type: 2}
+    - {fileID: 11400000, guid: 0c95118b239c47e79734a43da96d3003, type: 2}
+    maxEnemyCount: 20
+    spawnTime: 0.8
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: ddd84bcfcf544a4587475243ce7d3005, type: 2}
+    - {fileID: 11400000, guid: 4a62579141c34d079490e8b2b97d3004, type: 2}
+    maxEnemyCount: 14
+    spawnTime: 0.9
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: ddd84bcfcf544a4587475243ce7d3005, type: 2}
+    - {fileID: 11400000, guid: f19ac8717a5d41fe8f4f1379f88d3002, type: 2}
+    maxEnemyCount: 18
+    spawnTime: 0.8
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: 1b9b423421539754db39b23ac14ae1cb, type: 2}
+    - {fileID: 11400000, guid: 76b7bf89383522f4783ccb67ad7d412a, type: 2}
+    - {fileID: 11400000, guid: eb35cf2a8dc447cbab9671fd335d3006, type: 2}
+    maxEnemyCount: 24
+    spawnTime: 0.75
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: ddd84bcfcf544a4587475243ce7d3005, type: 2}
+    - {fileID: 11400000, guid: 0c95118b239c47e79734a43da96d3003, type: 2}
+    - {fileID: 11400000, guid: eb35cf2a8dc447cbab9671fd335d3006, type: 2}
+    maxEnemyCount: 22
+    spawnTime: 0.7
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: 1b9b423421539754db39b23ac14ae1cb, type: 2}
+    - {fileID: 11400000, guid: ddd84bcfcf544a4587475243ce7d3005, type: 2}
+    - {fileID: 11400000, guid: 76b7bf89383522f4783ccb67ad7d412a, type: 2}
+    maxEnemyCount: 24
+    spawnTime: 0.7
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: ddd84bcfcf544a4587475243ce7d3005, type: 2}
+    - {fileID: 11400000, guid: 0c95118b239c47e79734a43da96d3003, type: 2}
+    - {fileID: 11400000, guid: eb35cf2a8dc447cbab9671fd335d3006, type: 2}
+    - {fileID: 11400000, guid: f19ac8717a5d41fe8f4f1379f88d3002, type: 2}
+    maxEnemyCount: 30
+    spawnTime: 0.6
+    pathId: 0

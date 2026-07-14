@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87a54bd288a44f019aca2ec9985bdbaa, type: 3}
+  m_Name: First Stage Data
+  m_EditorClassIdentifier: 
+  waves:
+  - enemies:
+    - {fileID: 11400000, guid: 0c95118b239c47e79734a43da96d3003, type: 2}
+    - {fileID: 11400000, guid: f19ac8717a5d41fe8f4f1379f88d3002, type: 2}
+    maxEnemyCount: 10
+    spawnTime: 1
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: 4a62579141c34d079490e8b2b97d3004, type: 2}
+    - {fileID: 11400000, guid: eb35cf2a8dc447cbab9671fd335d3006, type: 2}
+    maxEnemyCount: 15
+    spawnTime: 1
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: 0c95118b239c47e79734a43da96d3003, type: 2}
+    - {fileID: 11400000, guid: 4a62579141c34d079490e8b2b97d3004, type: 2}
+    maxEnemyCount: 25
+    spawnTime: 1
+    pathId: 0
+  - enemies:
+    - {fileID: 11400000, guid: ddd84bcfcf544a4587475243ce7d3005, type: 2}
+    maxEnemyCount: 7
+    spawnTime: 1
+    pathId: 0

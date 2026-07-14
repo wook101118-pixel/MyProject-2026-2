@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48312f43c86f4de29d0addbd6895ae04, type: 3}
+  m_Name: Frost Golem Enemy Data
+  m_EditorClassIdentifier: 
+  enemyName: Frost Golem
+  monsterType: 12
+  enemyPrefab: {fileID: 1284127920081250522, guid: 990b91f55717b064fab08ef389f0369a, type: 3}
+  maxHp: 600
+  moveSpeed: 0.45
+  gold: 60
+  damageToPlayer: 4
+  attacksPlayerBase: 1
+  isFlying: 1
+  canBeBlocked: 1
+  soldierAttackDamage: 3
+  soldierAttackInterval: 1
+  usesRangedSoldierAttack: 0
+  rangedAttackRange: 3.5
+  rangedAttackRate: 1.5
+  rangedProjectilePrefab: {fileID: 0}
+  rangedProjectileSpeed: 5
+  rangedProjectileLifetime: 4
+  rangedImpactEffectPrefab: {fileID: 0}
+  rangedImpactEffectSize: 1
+  rangedExplosionRadius: 0
+  rangedExplosionMaxTargets: 1
+  rangedExplosionTargetLayers:
+    serializedVersion: 2
+    m_Bits: 1
+  rangedExplosionTargetFaction: 0
+  providesMoveSpeedSupport: 0
+  supportRange: 2.5
+  supportMoveSpeedMultiplier: 1.15
+  supportLingeringDuration: 3
+  supportScanInterval: 0.2
+  bossIntroData: {fileID: 11400000, guid: 569fb594d855b1c40b83dd0d09c15dc7, type: 2}
+  towerDestructionAbility: {fileID: 0}

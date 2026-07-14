@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a7c306500adfd9408a6a2dc76fed8a9, type: 3}
+  m_Name: Heal Skill
+  m_EditorClassIdentifier: 
+  skillId: heal
+  displayName: "\uD68C\uBCF5"
+  description: HEAL
+  icon: {fileID: 3027786467292887404, guid: 104b54f3748eb417ea1085bf0eafaf1f, type: 3}
+  cooldown: 15
+  targetMode: 3
+  range: 0
+  effectRadius: 0
+  requireTargetCollider: 0
+  validTargetLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  useSoundId: 32
+  effectPrefab: {fileID: 5779286969883517647, guid: 10d33d54156d3b24fa0cd7871f846edb, type: 3}
+  damage: 0
+  duration: 1.1

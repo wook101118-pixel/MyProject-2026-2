@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d5408f131104faabd4d2d6f014aaad5, type: 3}
+  m_Name: Revived Statue Boss Intro Data
+  m_EditorClassIdentifier: 
+  bossId: Revived Statue
+  bossTitle: "\uBCF4\uC2A4 \uB4F1\uC7A5!"
+  bossName: "\uBD80\uD65C\uD55C \uC11D\uC0C1"
+  bossSprite: {fileID: 2349873625552474122, guid: 00be7a325c4e6934391adda52d1779a3, type: 3}
+  backgroundColor: {r: 1, g: 0.6384316, b: 0.39308167, a: 0.82}
+  bannerColor: {r: 0.04, g: 0.025, b: 0.02, a: 0.92}
+  titleColor: {r: 1, g: 1, b: 1, a: 1}
+  nameColor: {r: 1, g: 0.92, b: 0.16, a: 1}
+  hasIntroSound: 1
+  introSoundId: 10
+  displayDuration: 1.5

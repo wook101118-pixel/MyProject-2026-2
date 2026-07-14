@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a7c306500adfd9408a6a2dc76fed8a9, type: 3}
+  m_Name: Meteor Skill
+  m_EditorClassIdentifier: 
+  skillId: meteor
+  displayName: "\uC6B4\uC11D"
+  description: METEOR
+  icon: {fileID: -1783808350427418317, guid: 9b1b62d6caa26ee45af6ddbb88b147d3, type: 3}
+  cooldown: 60
+  targetMode: 2
+  range: 100
+  effectRadius: 2.75
+  requireTargetCollider: 0
+  validTargetLayers:
+    serializedVersion: 2
+    m_Bits: 128
+  useSoundId: 32
+  effectPrefab: {fileID: 1020231289304783943, guid: b068d4a53fa71914bb50bf6ff221caa0, type: 3}
+  damage: 40
+  duration: 0.25

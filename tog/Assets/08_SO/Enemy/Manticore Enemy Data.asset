@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48312f43c86f4de29d0addbd6895ae04, type: 3}
+  m_Name: Manticore Enemy Data
+  m_EditorClassIdentifier: 
+  enemyName: Manticore
+  monsterType: 8
+  enemyPrefab: {fileID: 3996357295956236746, guid: 876dc03393d55a344ad22353c58b97e2, type: 3}
+  maxHp: 30
+  moveSpeed: 1.6
+  gold: 50
+  damageToPlayer: 2
+  attacksPlayerBase: 1
+  isFlying: 0
+  canBeBlocked: 1
+  soldierAttackDamage: 1
+  soldierAttackInterval: 1
+  usesRangedSoldierAttack: 1
+  rangedAttackRange: 3.5
+  rangedAttackRate: 1.5
+  rangedProjectilePrefab: {fileID: 5121405255522952312, guid: acb918071ed1f5442897e3fb73c5bf89, type: 3}
+  rangedProjectileSpeed: 5
+  rangedProjectileLifetime: 4
+  rangedImpactEffectPrefab: {fileID: 0}
+  rangedImpactEffectSize: 1
+  rangedExplosionRadius: 0
+  rangedExplosionMaxTargets: 1
+  rangedExplosionTargetLayers:
+    serializedVersion: 2
+    m_Bits: 1
+  rangedExplosionTargetFaction: 0
+  providesMoveSpeedSupport: 0
+  supportRange: 2.5
+  supportMoveSpeedMultiplier: 1.15
+  supportLingeringDuration: 3
+  supportScanInterval: 0.2
+  bossIntroData: {fileID: 0}
+  towerDestructionAbility: {fileID: 0}
